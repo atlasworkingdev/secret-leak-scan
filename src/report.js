@@ -32,7 +32,7 @@ export function formatText(result, { color = useColor(process.stdout) } = {}) {
   lines.push('');
 
   if (result.findings.length === 0) {
-    lines.push(c.green('✔ No exposed secrets found.'));
+    lines.push(c.green('No exposed secrets found.'));
     return lines.join('\n');
   }
 

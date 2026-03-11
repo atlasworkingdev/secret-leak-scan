@@ -5,7 +5,7 @@
 ![dependencies](https://img.shields.io/badge/dependencies-0-blue)
 [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
-**Find the API keys your app is leaking: in the code, in the frontend bundle, in `.env` files and in git history.**
+Finds the API keys your app is leaking: in the code, in the frontend bundle, in `.env` files and in git history.
 
 AI app builders make it easy to paste a Stripe or OpenAI key straight into a component, or to name a variable `NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY` and ship your admin key to every visitor. `secret-leak-scan` finds those before someone else does.
 
@@ -106,9 +106,9 @@ npm test
 
 The test suite builds a throwaway git repository with fake keys at runtime, so this repository never contains anything that looks like a real secret.
 
-## Need a hand?
+## Contact
 
-If the scan finds something and you would rather have it cleaned up for you, reach out on X: [@rivesandev](https://x.com/rivesandev).
+If it finds something and you'd rather have someone clean it up, I'm on X: [@rivesandev](https://x.com/rivesandev).
 
 ## License
 
