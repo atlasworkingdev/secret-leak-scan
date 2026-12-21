@@ -2,6 +2,19 @@
   "name": "secret-leak-scan",
   "version": "1.0.0",
   "description": "Find API keys and secrets exposed in your code, frontend bundle, .env files and git history (Stripe, Supabase, OpenAI, AWS, GitHub...).",
+  "keywords": [
+    "secrets",
+    "secret-scanner",
+    "api-keys",
+    "security",
+    "stripe",
+    "supabase",
+    "openai",
+    "git",
+    "lovable",
+    "bolt",
+    "cursor"
+  ],
   "type": "module",
   "bin": {
     "secret-leak-scan": "bin/secret-leak-scan.js"
@@ -16,18 +29,13 @@
   "engines": {
     "node": ">=18"
   },
-  "keywords": [
-    "secrets",
-    "secret-scanner",
-    "api-keys",
-    "security",
-    "stripe",
-    "supabase",
-    "openai",
-    "git",
-    "lovable",
-    "bolt",
-    "cursor"
-  ],
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://github.com/atlasworkingdev/secret-leak-scan#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atlasworkingdev/secret-leak-scan.git"
+  },
+  "bugs": {
+    "url": "https://github.com/atlasworkingdev/secret-leak-scan/issues"
+  }
 }
